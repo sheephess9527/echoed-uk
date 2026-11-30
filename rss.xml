@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>且待小僧伸伸脚</title>
+      <link>https://echoed.uk/echo-nightboat.html</link>
+      <guid>https://echoed.uk/echo-nightboat.html</guid>
+      <category>文章</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>张岱给《夜航船》写序，讲了一个船上的故事：读书人高谈阔论，和尚缩着脚睡；问了两句，和尚笑说「且待小僧伸伸脚」。名字记错不要紧，要紧的是别让人伸脚。</description>
+    </item>
     <item>
       <title>手不认温度，只认快慢</title>
       <link>https://echoed.uk/echo-ironrail.html</link>
