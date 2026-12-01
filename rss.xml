@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>两万个点，一条斜线</title>
+      <link>https://echoed.uk/echo-hhyline.html</link>
+      <guid>https://echoed.uk/echo-hhyline.html</guid>
+      <category>文章</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>1935 年，胡焕庸把全国人口一个点一个点落到地图上，一点两万人，两万多个点。点子摆完，一条从瑷珲到腾冲的斜线自己露了出来：东南 36% 的地方，住着 96% 的人。</description>
+    </item>
     <item>
       <title>且待小僧伸伸脚</title>
       <link>https://echoed.uk/echo-nightboat.html</link>
