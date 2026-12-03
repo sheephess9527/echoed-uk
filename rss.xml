@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>西湖的五笔账</title>
+      <link>https://echoed.uk/echo-xihuzhuang.html</link>
+      <guid>https://echoed.uk/echo-xihuzhuang.html</guid>
+      <category>文章</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>苏轼给朝廷写信要钱疏浚西湖，最出名的一句是「杭州之有西湖，如人之有眉目」。可这封信真正管用的，是后面那五笔账。</description>
+    </item>
     <item>
       <title>揣回口袋的那几格电</title>
       <link>https://echoed.uk/echo-coldphone.html</link>
