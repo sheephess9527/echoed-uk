@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>一勺油，穿过铜钱孔</title>
+      <link>https://echoed.uk/echo-oilman.html</link>
+      <guid>https://echoed.uk/echo-oilman.html</guid>
+      <category>文章</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>欧阳修《归田录》里，神射手陈尧咨十箭中八九，卖油翁只微微点头：「无他，但手熟尔。」他把铜钱盖在葫芦口，一勺油从钱孔淋进去，钱不湿。了不起的本事，拆开来多半叫「熟」。</description>
+    </item>
     <item>
       <title>怎么一冷就想上厕所？</title>
       <link>https://echoed.uk/echo-coldurge.html</link>
