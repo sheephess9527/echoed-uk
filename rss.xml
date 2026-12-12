@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>烧掉的，总是外面那一圈</title>
+      <link>https://echoed.uk/echo-liuhe.html</link>
+      <guid>https://echoed.uk/echo-liuhe.html</guid>
+      <category>文章</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>六和塔外面的木檐烧了又修，里面的砖塔身是南宋留下的，八百多年没换。能立得久的东西，容得下外面一遍遍地坏，守得住里面那一层不动。</description>
+    </item>
 
     <item>
       <title>嘴前那一小团白</title>
