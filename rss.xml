@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>他回家去取尺码</title>
+      <link>https://echoed.uk/echo-shoesize.html</link>
+      <guid>https://echoed.uk/echo-shoesize.html</guid>
+      <category>文章</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>郑人买履：尺码量好了却忘在家里，宁信度，无自信也。尺码是脚的抄本，脚在的时候，先问脚。</description>
+    </item>
 
     <item>
       <title>一道下给厚毛的命令</title>
