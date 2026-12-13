@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>手指泡皱，是吸饱了水吗？</title>
+      <link>https://echoed.uk/echo-prune.html</link>
+      <guid>https://echoed.uk/echo-prune.html</guid>
+      <category>文章</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>手指泡皱不是皮肤吸水胀出来的，是神经让血管收紧拉出来的。泡皱了能说明神经在干活，没皱却说明不了它坏了：有，证明得了在场；没有，证明不了缺席。</description>
+    </item>
 
     <item>
       <title>烧掉的，总是外面那一圈</title>
