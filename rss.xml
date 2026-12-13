@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>一道下给厚毛的命令</title>
+      <link>https://echoed.uk/echo-goosebumps.html</link>
+      <guid>https://echoed.uk/echo-goosebumps.html</guid>
+      <category>文章</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>冷了、怕了，汗毛根上的立毛肌一收，就起鸡皮疙瘩。这道命令本来是下给一身厚毛的；人的毛稀了，命令照下，背后还连着毛囊里慢慢在做的事。</description>
+    </item>
 
     <item>
       <title>等潮水把钢梁放下来</title>
