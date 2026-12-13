@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>嘴前那一小团白</title>
+      <link>https://echoed.uk/echo-whitebreath.html</link>
+      <guid>https://echoed.uk/echo-whitebreath.html</guid>
+      <category>文章</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>冬天呼出的白气，是热的湿气撞上冷空气凝成的小水珠，只活在两股空气相遇、还没混匀的那一小段。有些东西只在相遇时看得见。</description>
+    </item>
 
     <item>
       <title>他回家去取尺码</title>
