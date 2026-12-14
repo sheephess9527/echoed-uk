@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>那位劝人改烟囱的客人</title>
+      <link>https://echoed.uk/echo-chimney.html</link>
+      <guid>https://echoed.uk/echo-chimney.html</guid>
+      <category>文章</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>《汉书·霍光传》曲突徙薪：救火的功劳看得见，防火的功劳是一件没发生的事，所以常常没座位。论功的时候，记得给说烟囱的人留一把椅子。</description>
+    </item>
 
     <item>
       <title>手指泡皱，是吸饱了水吗？</title>
