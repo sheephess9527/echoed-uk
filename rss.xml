@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>一块钱背面的界桩</title>
+      <link>https://echoed.uk/echo-santan.html</link>
+      <guid>https://echoed.uk/echo-santan.html</guid>
+      <category>文章</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>一元纸币背面的三潭印月，最早是苏轼立在湖上的禁种界桩。一处风景能留下来，往往是因为先有人守住了一条不起眼的线。</description>
+    </item>
 
     <item>
       <title>那位劝人改烟囱的客人</title>
