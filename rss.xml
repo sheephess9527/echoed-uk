@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>门把手先咬了我一口</title>
+      <link>https://echoed.uk/echo-static.html</link>
+      <guid>https://echoed.uk/echo-static.html</guid>
+      <category>文章</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>冬天被门把手电一下，不是冬天多造出了电，是空气里那层替我们悄悄收拾的水汽退场了；有些照顾，要等它不在了才被看见。</description>
+    </item>
     <item>
       <title>一块钱背面的界桩</title>
       <link>https://echoed.uk/echo-santan.html</link>
