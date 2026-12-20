@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>阳光往屋里多走了三米</title>
+      <link>https://echoed.uk/echo-winterlight.html</link>
+      <guid>https://echoed.uk/echo-winterlight.html</guid>
+      <category>文章</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>有些东西肯走近，不是因为它变热了，而是因为它肯放低。冬天屋里那一大块光，就是这么来的。</description>
+    </item>
 
     <item>
       <title>拱宸桥是拱给谁看的？</title>
