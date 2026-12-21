@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>解了几千头牛，他还会慢下来</title>
+      <link>https://echoed.uk/echo-paoding.html</link>
+      <guid>https://echoed.uk/echo-paoding.html</guid>
+      <category>文章</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>熟练不是不再害怕，是把怕留给真正难的那一处；处处都快的人，刀坏得也快。</description>
+    </item>
 
     <item>
       <title>阳光往屋里多走了三米</title>
