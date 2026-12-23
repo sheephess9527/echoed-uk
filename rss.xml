@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>一块朝里挂的匾</title>
+      <link>https://echoed.uk/echo-jieqi.html</link>
+      <guid>https://echoed.uk/echo-jieqi.html</guid>
+      <category>文章</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>朝外的话是说给别人听的承诺，朝里的话才是每天管着手的规矩；一句话要管用，先得挂对方向。</description>
+    </item>
 
     <item>
       <title>烧起来之前，先冷一阵</title>
