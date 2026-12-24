@@ -6,7 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>松柏也掉叶子</title>
+      <link>https://echoed.uk/echo-pine.html</link>
+      <guid>https://echoed.uk/echo-pine.html</guid>
+      <category>文章</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>松柏不是不掉叶子，是不在同一个冬天全掉；扛得住，往往不是不受伤，是一边掉一边长，枝上总留着一半绿。</description>
+    </item>
 
     <item>
       <title>一块朝里挂的匾</title>
