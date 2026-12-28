@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>白堤不是白居易修的</title>
+      <link>https://echoed.uk/echo-baidi.html</link>
+      <guid>https://echoed.uk/echo-baidi.html</guid>
+      <category>文章</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>西湖上那条从断桥走到平湖秋月的白堤，大家都说是白居易修的。其实他写诗夸它的时候，它已经在那儿了；他自己修的那条堤，早就找不到了。</description>
+    </item>
     <item>
       <title>岔路里还有岔路</title>
       <link>https://echoed.uk/echo-qilu.html</link>
