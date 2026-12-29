@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>冷天的鼻涕，是从哪儿来的？</title>
+      <link>https://echoed.uk/echo-coldnose.html</link>
+      <guid>https://echoed.uk/echo-coldnose.html</guid>
+      <category>文章</category>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>冬天一出门，鼻子就开始滴。不是感冒，是鼻子在加班：它要把冷空气烘暖、润湿再送进肺里，干冷天里黏膜得多出水；你呼出的热气碰到冰凉的鼻尖，又凝下一层水。</description>
+    </item>
     <item>
       <title>白堤不是白居易修的</title>
       <link>https://echoed.uk/echo-baidi.html</link>
