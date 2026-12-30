@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>水不跳过坑</title>
+      <link>https://echoed.uk/echo-yingke.html</link>
+      <guid>https://echoed.uk/echo-yingke.html</guid>
+      <category>文章</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>《孟子》里，学生问孔子为什么老夸水。孟子答：有源头的水日夜不停，遇到坑先把它灌满，再往前走，一路到海。夏天一场暴雨也能灌满沟渠，可雨一停，站着就能等它干掉。</description>
+    </item>
     <item>
       <title>冷天的鼻涕，是从哪儿来的？</title>
       <link>https://echoed.uk/echo-coldnose.html</link>
