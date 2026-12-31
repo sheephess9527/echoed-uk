@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>「旦」字底下那一横</title>
+      <link>https://echoed.uk/echo-dan.html</link>
+      <guid>https://echoed.uk/echo-dan.html</guid>
+      <category>文章</category>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>「元旦」两个字，比一月一日老得多。夏商周秦，一年从哪天算起换过好几回，这个词一直没换。「元」是头一个，「旦」是太阳刚离开地面的那个早上。</description>
+    </item>
     <item>
       <title>水不跳过坑</title>
       <link>https://echoed.uk/echo-yingke.html</link>
