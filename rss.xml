@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>一杯就上脸</title>
+      <link>https://echoed.uk/echo-flush.html</link>
+      <guid>https://echoed.uk/echo-flush.html</guid>
+      <category>文章</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>饭桌上常听人说：脸红的人能喝，酒都散出来了。其实正相反。脸红，是酒精拆到一半卡住了：拆乙醛的那把酶不大好使，乙醛堵在身体里，血管跟着扩张。</description>
+    </item>
     <item>
       <title>「旦」字底下那一横</title>
       <link>https://echoed.uk/echo-dan.html</link>
