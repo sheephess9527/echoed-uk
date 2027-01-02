@@ -6,8 +6,16 @@
     <atom:link href="https://echoed.uk/rss.xml" rel="self" type="application/rss+xml"/>
     <description>一个安静的个人策展站。共鸣 &gt; 噪音 · 深度 &gt; 广度 · 持久 &gt; 短暂。只在有真正值得分享的东西时，才发出一次回响。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
 
+    <item>
+      <title>一年算长，还是算短？</title>
+      <link>https://echoed.uk/echo-zhaojun.html</link>
+      <guid>https://echoed.uk/echo-zhaojun.html</guid>
+      <category>文章</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>《庄子·逍遥游》里有一句：「朝菌不知晦朔，蟪蛄不知春秋。」早上长出来的菌子，活不到月底；夏天的蝉，过不完一年。可庄子真正想刺的，是后面那一句。</description>
+    </item>
     <item>
       <title>一杯就上脸</title>
       <link>https://echoed.uk/echo-flush.html</link>
